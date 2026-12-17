@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A S V Surya Thanush — Engineering Portfolio</title>
+<meta name="description" content="Embedded hardware engineer, technical founder and product engineering consultant based in Andhra Pradesh, India.">
+<style>
+:root{--ink:#17242b;--paper:#f4f3ed;--muted:#69777b;--line:#cbd2cc;--acid:#c7f36b;--teal:#087e78;--orange:#f08a55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.brand{font-weight:850;letter-spacing:.04em}.navlinks{display:flex;gap:24px;color:var(--muted)}
+.hero{min-height:75vh;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:76px 0 64px;position:relative}
+.kicker,.eyebrow{font:700 11px/1.3 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(54px,8vw,112px);line-height:.88;letter-spacing:-.075em;margin:22px 0 24px;max-width:850px}
+h1 span{color:var(--teal)}.intro{font-size:clamp(17px,2vw,21px);line-height:1.5;max-width:680px;color:#435158}
+.contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-email{margin:13px 0 0;font-size:13px;font-weight:650;color:var(--teal)}.hero-email a{border-bottom:1px solid var(--teal);padding-bottom:2px}.pill{border:1px solid var(--ink);padding:12px 17px;border-radius:99px;font-size:12px;font-weight:700}.pill.primary{background:var(--acid);border-color:var(--acid)}
+.hero-art{min-height:390px;position:relative;border:1px solid var(--line);background:#e8e9df;overflow:hidden;display:grid;place-items:center}
+.orbit{width:260px;height:260px;border:1px solid #8fa19a;border-radius:50%;position:absolute;animation:spin 28s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #8fa19a;border-radius:50%;inset:28px}.orbit:after{inset:70px}
+.core{width:116px;height:116px;background:var(--acid);border:1px solid var(--ink);display:grid;place-items:center;font:800 13px ui-monospace,monospace;transform:rotate(-8deg);box-shadow:12px 12px 0 var(--teal);z-index:1}
+.float-tag{position:absolute;padding:8px 10px;background:var(--ink);color:white;font:11px ui-monospace,monospace}.tag-a{top:12%;left:8%}.tag-b{right:7%;bottom:14%;background:var(--orange);color:var(--ink)}
+section{padding:72px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+h2{font-size:clamp(32px,5vw,56px);letter-spacing:-.06em;line-height:.95;margin:10px 0 0}.section-note{max-width:330px;color:var(--muted);font-size:13px;line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:35px}.stat{border-top:2px solid var(--ink);padding:14px 0}.stat b{font-size:32px;letter-spacing:-.06em;display:block}.stat small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.timeline{display:grid;gap:24px}.role{display:grid;grid-template-columns:210px 1fr;gap:30px;padding:24px 0;border-top:1px solid var(--line)}.date{font:12px ui-monospace,monospace;color:var(--teal)}.role h3,.project h3{font-size:23px;letter-spacing:-.04em;margin:0 0 5px}.company{font-size:13px;color:var(--muted);margin-bottom:13px}.company strong{color:var(--teal);font-weight:850}.client{font:11px ui-monospace,monospace;color:var(--teal);font-weight:800;margin:6px 0 13px}.role p,.project p{font-size:14px;line-height:1.65;color:#4b595d;margin:0 0 10px}
+.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font:10px ui-monospace,monospace;border:1px solid #a9b9b0;border-radius:30px;padding:6px 9px;color:#344b4b;background:#e7eee8;font-weight:700}.role-tag{background:#172f35;color:#d8f7a2;border-color:#172f35;font-weight:850}.patent b{display:inline-block;background:#dff1dc;color:#12645d;border:1px solid #a7cdbb;border-radius:4px;padding:4px 7px;margin:0 0 9px;font-weight:900;letter-spacing:.02em}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);padding:22px;background:#f8f8f2;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-5px);border-color:var(--teal)}
+.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:16px}.project-num{font:11px ui-monospace,monospace;color:var(--teal)}.project h3{font-size:20px}.client{font:11px ui-monospace,monospace;color:var(--muted);margin:6px 0 13px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0}.photo{display:block;width:100%;min-width:0;aspect-ratio:16/10;object-fit:contain;background:#e3e8df}.photo:only-child{grid-column:1/-1;aspect-ratio:16/9}
+.patents{display:grid;grid-template-columns:1fr 1fr;gap:12px}.patent{padding:17px;border:1px solid var(--line);font-size:13px;line-height:1.5}.patent b{display:block;color:var(--teal);font:12px ui-monospace,monospace;margin-bottom:7px}
+.awards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.award{padding:18px;background:#e9eee6}.award b{display:block;font-size:15px;margin-bottom:5px}.award small{color:var(--muted)}
+.edu{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding:22px 0}.edu strong{font-size:19px}.edu span{font:12px ui-monospace,monospace;color:var(--muted)}
+footer{padding:60px 0 35px;background:var(--ink);color:#f4f3ed;margin-top:40px}.footer-grid{display:flex;justify-content:space-between;gap:30px;align-items:end}footer h2{max-width:650px}footer p{color:#b5c0bd;font-size:13px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+/* Highlight hierarchy: company names, project roles, technologies and patent identifiers. */
+.company strong{color:#087e78;font-weight:900;letter-spacing:.005em}
+.project .client{color:#087e78;font-weight:900;letter-spacing:.09em}
+.project-top .role-tag{background:#172f35;color:#d8f7a2;border:1px solid #172f35;font-weight:900;letter-spacing:.07em}
+.project .skills .skill{background:#e1f0ed;color:#075f5b;border:1px solid #8ebeb2;font-weight:850}
+.patent b{display:inline-block;background:#dff1dc;color:#075f5b;border:1px solid #8ebeb2;border-radius:4px;padding:4px 7px;margin:0 0 9px;font:900 12px ui-monospace,monospace;letter-spacing:.025em}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.wrap{width:min(100% - 32px,600px)}.navlinks{gap:12px}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.hero{grid-template-columns:1fr;padding:55px 0}.hero-art{min-height:300px}.stats{grid-template-columns:repeat(2,1fr)}.role{grid-template-columns:1fr;gap:10px}.project-grid,.patents,.awards{grid-template-columns:1fr}.section-head,.footer-grid{display:block}.section-note{margin-top:15px}.edu{display:block}.edu span{display:block;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.hero-art{display:block;isolation:isolate;min-height:440px}
+.hero-art .orbit{top:12%;left:16%;z-index:-1}
+.hero-art .float-tag{z-index:4}.hero-art .tag-a{top:5%;left:5%}.hero-art .tag-b{bottom:4%;right:4%}
+.hero-photo{position:absolute;margin:0;padding:8px;background:#f8f8f2;border:1px solid var(--ink);box-shadow:7px 8px 0 rgba(23,36,43,.15)}
+.portrait-photo{width:59%;left:8%;top:12%;z-index:1;transform:rotate(-2deg)}
+.candid-photo{width:56%;right:5%;bottom:12%;z-index:2;transform:rotate(9deg);transition:transform .3s ease}
+.candid-photo:hover{transform:rotate(4deg) translateY(-4px)}
+.hero-photo figcaption{font:9px ui-monospace,monospace;letter-spacing:.07em}.hero-photo figcaption{padding:9px 2px 2px;color:var(--ink)}
+.hero-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.candid-photo img{aspect-ratio:4/3}
+@media(max-width:760px){.hero-art{min-height:clamp(350px,95vw,480px)}.portrait-photo{width:53%}.candid-photo{width:51%}}
+@media(prefers-reduced-motion:reduce){.candid-photo:hover{transform:rotate(9deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#">ASV / ENGINEERING</a><div class="navlinks"><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#patents">Patents</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+ <div><div class="kicker">Embedded systems / Product engineering / IoT</div>
+ <h1>A S V<br>Surya <span>Thanush.</span></h1>
+ <p class="intro">Engineer, technical founder and consultant building electronics products from first principles — from compact sensing hardware and embedded platforms to connected industrial systems and production-ready devices.</p>
+ <div class="contact"><a class="pill primary" href="tel:+919390784876">Call +91 9390784876</a><a class="pill" href="#work">Explore selected work ↓</a></div>
+ <p class="hero-email"><a href="mailto:surya@athma-labs.com">surya@athma-labs.com ↗</a></p>
+ <div class="stats"><div class="stat"><b>40+</b><small>Projects handled / developed</small></div><div class="stat"><b>4</b><small>Patent applications</small></div><div class="stat"><b>150K</b><small>Devices deployed at Intangles</small></div><div class="stat"><b>5–6 wk</b><small>Target product cycle at Athma</small></div></div>
+ </div>
+ <div class="hero-art" aria-label="Professional portrait and candid photograph"><div class="orbit"></div><figure class="hero-photo portrait-photo"><img src="profile-pic.jpeg" alt="A S V Surya Thanush"><figcaption>A S V SURYA THANUSH</figcaption></figure><figure class="hero-photo candid-photo"><img src="candid.jpg" alt="Surya working at an electronics bench"><figcaption>BEHIND THE ENGINEERING</figcaption></figure><div class="float-tag tag-a">HW × FW × SYSTEMS</div><div class="float-tag tag-b">BUILD / TEST / SHIP</div></div>
+</header>
+
+<section id="experience" class="reveal">
+ <div class="section-head"><div><div class="eyebrow">01 / Career</div><h2>Experience &<br>responsibility.</h2></div><p class="section-note">A mix of founder-led product development, startup hardware leadership and deep-tech product engineering.</p></div>
+ <div class="timeline">
+  <article class="role"><div class="date">MAY 2026 — PRESENT</div><div><h3>Founder & Lead Engineer</h3><div class="company"><strong>Athma Tech Labs LLP</strong> · Andhra Pradesh, India</div><p>Built and lead a four-person team and developed an in-house agritech IoT product. The services vertical delivers engineering across industrial, automotive, medical and consumer IoT sectors. Introduced a tighter product workflow targeting 5–6-week cycles across design, testing and validation.</p><div class="chips"><span class="chip">Technical leadership</span><span class="chip">Agritech IoT</span><span class="chip">Product development</span><span class="chip">Validation</span></div><div class="photos"><img class="photo" src="athmalabs-1.jpeg" alt="Athma electronics workbench" loading="lazy"><img class="photo" src="athmalabs-2.jpeg" alt="Athma lab workspace" loading="lazy"></div></div></article>
+  <article class="role"><div class="date">MAY 2025 — JAN 2026</div><div><h3>Senior Embedded Hardware Engineer</h3><div class="company"><strong>Intangles Labs Pvt. Ltd.</strong> · Pune, India</div><p>One of two senior hardware engineers supporting a 15+ person team, reporting directly to the COO and CEO. Worked on automotive Ethernet, 76–81 GHz radar and AIS-140 compliance; contributed to planning for in-house production at 4,000 units/month. Developed Qualcomm processor-based, multi-camera offline-AI driver-monitoring hardware. The company's commercial-vehicle tracking, vehicle health and driver-monitoring products had 150,000 devices deployed. Company valuation was stated as US$120M at departure.</p><div class="chips"><span class="chip">Automotive</span><span class="chip">Qualcomm</span><span class="chip">Radar</span><span class="chip">AIS-140</span><span class="chip">Production scale-up</span></div><div class="photos"><img class="photo" src="senior-engineer-1.jpeg" alt="Driver monitoring camera" loading="lazy"><img class="photo" src="senior-engineer.jpeg" alt="Intangles team" loading="lazy"></div></div></article>
+  <article class="role"><div class="date">APR 2023 — NOV 2025</div><div><h3>Co-founder</h3><div class="company"><strong>Metro-Mapper LLC</strong> · USA</div><p>Co-developed a multi-sensor silicon-wafer monitoring device for plasma and cold-etch chambers in semiconductor fabrication facilities. The design targeted sub-0.5 mm hardware, −35°C to 150°C environments, wireless communication and 128-channel digital sensor acquisition. Four patent applications cover different aspects of the system. The company was acquired by Insight Silica Inc. at a stated US$10M valuation.</p><div class="chips"><span class="chip">Semiconductor metrology</span><span class="chip">Ultra-thin electronics</span><span class="chip">Wireless sensing</span><span class="chip">Deep tech</span></div><div class="photos"><img class="photo" src="co-founder.jpeg" alt="Metro-Mapper team" loading="lazy"><img class="photo" src="co-founder-2.jpeg" alt="Wafer test bench" loading="lazy"></div></div></article>
+ </div>
+</section>
+
+<section id="work" class="reveal">
+ <div class="section-head"><div><div class="eyebrow">02 / Selected work</div><h2>Engineering in<br>the real world.</h2></div><p class="section-note">A selected set from 40+ projects.</p></div>
+ <div class="project-grid">
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 01</span><span class="chip role-tag">CONSULTANT</span><span class="chip">DEFENCE</span></div><h3>Handheld offline translator & intercom</h3><div class="client">DRDO</div><p>Handheld offline language and communication platform based on an NVIDIA Xavier system-on-module, with SSD storage, e-paper display, active-noise-cancelling microphone and a custom Linux OS.</p><div class="chips skills"><span class="chip skill">NVIDIA Xavier</span><span class="chip skill">Linux</span><span class="chip skill">Audio</span><span class="chip skill">E-paper</span></div><div class="photos"><img class="photo" src="project-01-1.jpg" alt="Device image restricted by NDA" loading="lazy"><img class="photo" src="project-01-2.jpg" alt="Internal hardware image restricted by NDA" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 02</span><span class="chip role-tag">CO-FOUNDER</span><span class="chip">SEMICONDUCTOR</span></div><h3>Silicon-wafer temperature monitoring</h3><div class="client">METRO-MAPPER LLC</div><p>Ultra-thin sensing hardware for plasma chambers, supporting 128 digital sensors, wireless power and a ceramic battery. Designed for −35°C to 150°C operation and covered by four patent applications.</p><div class="chips skills"><span class="chip skill">&lt;0.5 mm</span><span class="chip skill">128 sensors</span><span class="chip skill">Wireless power</span><span class="chip skill">FOUP</span></div><div class="photos"><img class="photo" src="project-02-1.jpeg" alt="Circular sensor wafer" loading="lazy"><img class="photo" src="project-02-2.jpeg" alt="Wafer test equipment" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 03</span><span class="chip role-tag">SENIOR ENGINEER</span><span class="chip">AUTOMOTIVE</span></div><h3>Three-camera offline-AI driver monitoring</h3><div class="client">INTANGLES LABS PVT. LTD.</div><p>Multi-camera driver-monitoring hardware built around a Qualcomm SoC, with Quectel collaboration, CAN-FD, RS-485, GNSS, supercapacitor backup, OBD-II and J1939 compatibility.</p><div class="chips skills"><span class="chip skill">Qualcomm SoC</span><span class="chip skill">CAN-FD</span><span class="chip skill">GNSS</span><span class="chip skill">J1939</span></div><div class="photos"><img class="photo" src="project-03-1.jpg" alt="Camera enclosure" loading="lazy"><img class="photo" src="project-03-2.jpg" alt="Camera mount" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 04</span><span class="chip role-tag">CONSULTANT</span><span class="chip">INDUSTRIAL</span></div><h3>Industrial AGV modernisation</h3><div class="client">JK TYRE LTD. · MYSORE</div><p>Revived early-2000s automated guided vehicles with Linux-based control hardware, ROS 2 SLAM, LiDAR, stereo depth camera and a dual-wheel BLDC motor drive for in-factory tyre transport.</p><div class="chips skills"><span class="chip skill">ROS 2</span><span class="chip skill">SLAM</span><span class="chip skill">LiDAR</span><span class="chip skill">BLDC</span></div><div class="photos"><img class="photo" src="project-04-1.jpg" alt="AGV drive assembly" loading="lazy"><img class="photo" src="project-04-2.jpg" alt="AGV wiring" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 05</span><span class="chip role-tag">ATHMA TECH LABS</span><span class="chip">INDUSTRIAL</span></div><h3>Multi-point industrial weighing system</h3><div class="client">ACME AUTOMATION</div><p>Multi-load-cell weighing controller with RS-232, RS-485, CAN, PROFIBUS, PROFINET, Ethernet and Modbus interfaces. Designed with reference to OIML R76-1 and IEC 61000 immunity requirements (verify exact test standards before publication).</p><div class="chips skills"><span class="chip skill">Load cells</span><span class="chip skill">PROFINET</span><span class="chip skill">Modbus</span><span class="chip skill">OIML</span></div><div class="photos"><img class="photo" src="project-05-1.jpeg" alt="Weighing controller enclosure" loading="lazy"><img class="photo" src="project-05-02.jpeg" alt="Controller and circuit board" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 06</span><span class="chip role-tag">CONSULTANT</span><span class="chip">ENERGY</span></div><h3>24-cell active cell-balancing circuit</h3><div class="client">VEMOCON TECHNOLOGIES</div><p>CAN-connected active-balancing board for a 24-cell 18650 Li-ion battery pack, with individual cell-voltage and temperature monitoring.</p><div class="chips skills"><span class="chip skill">24S Li-ion</span><span class="chip skill">Active balancing</span><span class="chip skill">CAN</span></div><div class="photos"><img class="photo" src="project-06-1.jpeg" alt="24-cell balancing circuit board" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 07</span><span class="chip role-tag">CONSULTANT</span><span class="chip">ENERGY</span></div><h3>Wireless pipeline monitoring</h3><div class="client">MAHAGENCO</div><p>Solar-powered Zigbee mesh sensor nodes and an LTE gateway for temperature and vibration monitoring of power-plant pipelines, supporting predictive maintenance and liquid-flow monitoring.</p><div class="chips skills"><span class="chip skill">Zigbee mesh</span><span class="chip skill">Solar</span><span class="chip skill">LTE gateway</span><span class="chip skill">Predictive maintenance</span></div><div class="photos"><img class="photo" src="project-07-1.jpg" alt="Pipeline monitoring electronics" loading="lazy"><img class="photo" src="project-07-2.jpeg" alt="Pipeline installation" loading="lazy"></div></article>
+  <article class="project"><div class="project-top"><span class="project-num">PROJECT / 08</span><span class="chip role-tag">CONSULTANT</span><span class="chip">COMPUTER VISION</span></div><h3>LoRa camera with onboard vision model</h3><div class="client">US-BASED STEALTH STARTUP</div><p>Solar-powered outdoor camera nodes with supercapacitor backup for crowd and wildlife tracking. LoRa-connected edge nodes report through a central LoRa-to-LTE gateway.</p><div class="chips skills"><span class="chip skill">Edge vision</span><span class="chip skill">LoRa</span><span class="chip skill">Solar</span><span class="chip skill">LTE gateway</span></div><div class="photos"><img class="photo" src="project-08-1.jpg" alt="Camera board layout and assembly" loading="lazy"><img class="photo" src="project-08-2.jpg" alt="Camera circuit board front and back" loading="lazy"></div></article>
+ </div>
+</section>
+
+<section id="patents" class="reveal">
+ <div class="section-head"><div><div class="eyebrow">03 / Intellectual property</div><h2>Patent<br>applications.</h2></div><p class="section-note">Four U.S. application numbers supplied for the Metro-Mapper metrology platform. Application status and inventorship should be confirmed before external publication.</p></div>
+ <div class="patents">
+  <div class="patent"><b>US 63/773,439</b>Device and method for uniform sensor distribution on a metrology device for semiconductor wafer.</div>
+  <div class="patent"><b>US 63/810,764</b>Wireless data transmission system for FOUP-integrated metrology devices in semiconductor fabrication.</div>
+  <div class="patent"><b>US 63/810,766</b>High-density, scalable sensor network for real-time temperature monitoring in silicon wafer processing.</div>
+  <div class="patent"><b>US 63/816,606</b>Compact thermal regulation system for batteries used in metrology devices at low and cryogenic temperatures.</div>
+ </div>
+</section>
+
+<section class="reveal">
+ <div class="section-head"><div><div class="eyebrow">04 / Recognition</div><h2>Milestones &<br>education.</h2></div></div>
+ <div class="awards">
+  <div class="award"><b>Top Rated Electronics Freelancer</b><small>Upwork Inc. · 2023–2025</small><p>PCB design, electronics design, IoT and firmware. 100% Job Success Rate.</p></div>
+  <div class="award"><b>Second Place — Sangam Hardware Hackathon</b><small>Pragyan 2021 · NIT Tiruchirappalli</small><p>Six-member team built a ROS-based disaster-management hexapod with an integrated camera system.</p></div>
+  <div class="award"><b>Top 10 Teams — e-Yantra Robotics Competition</b><small>IIT Bombay · 2021</small><p>Four-member team built an autonomous delivery drone in ROS with path optimisation and obstacle avoidance.</p></div>
+  <div class="award"><b>B.Tech — Electronics and Communication Engineering</b><small>2019–2023 · CGPA 8.25/10</small><p>National Institute of Technology, Tiruchirappalli.</p></div>
+ </div>
+</section>
+<footer id="contact"><div class="footer-grid"><div><div class="eyebrow" style="color:var(--acid)">05 / Get in touch</div><h2>Have a hard engineering problem?</h2><p>Available for product engineering, embedded hardware consulting and technical collaboration.</p></div><div><a class="pill primary" href="tel:+919390784876">+91 9390784876</a><p>Rajahmundry, Andhra Pradesh, India</p><p><a href="mailto:surya@athma-labs.com">surya@athma-labs.com</a><br><a href="https://www.linkedin.com/in/suryathanush/" target="_blank" rel="noopener noreferrer">linkedin.com/in/suryathanush/ ↗</a></p></div></div></footer>
+</div>
+<script>
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});items.forEach(el=>observer.observe(el));}else{items.forEach(el=>el.classList.add('visible'));}
+</script>
+</body></html>
